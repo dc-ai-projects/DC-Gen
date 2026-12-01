@@ -161,8 +161,9 @@ We provide step-by-step guides for applying DC-Gen to FLUX, Qwen-Image-Edit, Wan
 ```bibtex
 @inproceedings{he2025dc,
   title={DC-Gen: Post-Training Diffusion Acceleration with Deeply Compressed Latent Space},
-  author={He, Wenkun and Gu, Yuchao and Chen, Junyu and Zou, Dongyun and Lin, Yujun and Zhang, Zhekai and Xi, Haocheng and Li, Muyang and Zhu, Ligeng and Yu, Jincheng and Chen, Junsong and Xie, Enze and Han, Song and Cai, Han},
+  author={He, Wenkun and Gu, Yuchao and Chen, Junyu and Wu, Junyi and Ge, Wenhang and Zou, Dongyun and Lin, Yujun and Zhang, Zhekai and Xi, Haocheng and Li, Muyang and Zhu, Ligeng and Yu, Jincheng and Chen, Junsong and Xie, Enze and Han, Song and Cai, Han},
   booktitle={European Conference on Computer Vision (ECCV)},
+  publisher={Springer},
   year={2026}
 }
 
